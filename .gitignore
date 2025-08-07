@@ -1,0 +1,48 @@
+# xv6 Build Artifacts
+**/xv6-riscv/kernel/kernel
+**/xv6-riscv/kernel/*.o
+**/xv6-riscv/kernel/*.d
+**/xv6-riscv/kernel/*.asm
+**/xv6-riscv/kernel/*.sym
+**/xv6-riscv/user/_*
+**/xv6-riscv/user/*.o
+**/xv6-riscv/user/*.d
+**/xv6-riscv/user/*.asm
+**/xv6-riscv/user/*.sym
+**/xv6-riscv/mkfs/mkfs
+**/xv6-riscv/mkfs/*.o
+**/xv6-riscv/mkfs/*.d
+**/xv6-riscv/fs.img
+
+# QEMU and Debug Files
+**/xv6-riscv/.gdbinit
+**/xv6-riscv/qemu.out
+
+# Editor and IDE Files
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+
+# Compiled Object Files
+*.o
+*.a
+*.so
+*.dylib
+
+# Executable Files
+*.exe
+*.out
+*.app
+
+# Archive Files
+*.tar.gz
+*.zip
+*.rar
+*.7z
